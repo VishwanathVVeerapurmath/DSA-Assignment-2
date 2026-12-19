@@ -1,0 +1,2 @@
+Expected sample output:
+1 2 3 4

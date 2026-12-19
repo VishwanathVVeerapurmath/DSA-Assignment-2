@@ -1,0 +1,3 @@
+Question 14: Sliding Window Maximum
+
+For each window of size k, print the maximum value in that window.
